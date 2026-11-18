@@ -4,21 +4,19 @@
   "totalResults": 1,
   "format": "NVD_CVE",
   "version": "2.0",
-  "timestamp": "2099-01-01T00:00:00.000",
+  "timestamp": "2026-10-26T00:00:00.000",
   "vulnerabilities": [
     {
       "cve": {
         "id": "CVE-2099-10001",
-        "sourceIdentifier": "cve@mitre.org",
+        "sourceIdentifier": "training@example.invalid",
+        "published": "2026-01-01T00:00:00.000",
+        "lastModified": "2026-10-26T00:00:00.000",
         "vulnStatus": "Analyzed",
         "descriptions": [
           {
             "lang": "en",
             "value": "Synthetic vulnerability for offline API testing."
-          },
-          {
-            "lang": "es",
-            "value": "Vulnerabilidad sintética para pruebas sin conexión."
           }
         ],
         "metrics": {
@@ -42,7 +40,8 @@
               }
             }
           ]
-        }
+        },
+        "references": []
       }
     }
   ]
